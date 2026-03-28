@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(./venv/Scripts/python.exe -m pip install --upgrade pip)",
+      "Bash(\"./venv/Scripts/python.exe\" -c \":*)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/toprmrproducer/LIvekitAIVoice/main/list_trunks.py\")"
+    ]
+  }
+}
